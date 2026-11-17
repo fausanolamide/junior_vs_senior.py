@@ -1,0 +1,8 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pyc
+media/
+.DS_Store
+config.bat
+node_modules
